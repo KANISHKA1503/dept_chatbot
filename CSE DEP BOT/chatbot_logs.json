@@ -1,0 +1,284 @@
+[
+  {
+    "timestamp": "2025-11-14T00:17:58.694335",
+    "session_id": "session_1763059641014",
+    "query": "list the female faculty members",
+    "response": "The female faculty members are: Dr. R. Subha (HOD & Professor), Dr. V. S. Akshaya (Professor), Dr. S. Yasotha (Associate Professor), Dr. S. Ananthi (Assistant Professor), Dr. M. Suriya (Assistant Prof",
+    "sources": [
+      "https://sece.ac.in/department-computer-science-engineering-2/"
+    ],
+    "confidence": 1.0,
+    "method": "qa_match",
+    "intents": [
+      "faculty"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:18:09.500280",
+    "session_id": "session_1763059641014",
+    "query": "hod",
+    "response": "Dr. R. Subha is the Professor & Head of the CSE Department.",
+    "sources": [
+      "user-provided"
+    ],
+    "confidence": 1.0,
+    "method": "qa_match",
+    "intents": [
+      "faculty"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:18:24.129922",
+    "session_id": "session_1763059641014",
+    "query": "tell about hod",
+    "response": "Dr. R. Subha is the Professor and Head of the CSE Department. She holds a PhD and has extensive experience in Computer Science and Engineering. As the HOD, she leads the department and oversees academ",
+    "sources": [
+      "https://sece.ac.in/department-computer-science-engineering-2/"
+    ],
+    "confidence": 0.6666666666666666,
+    "method": "qa_match",
+    "intents": [
+      "faculty"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:18:43.471137",
+    "session_id": "session_1763059641014",
+    "query": "list the male phd faculties",
+    "response": "The male PhD holders are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr.",
+    "sources": [
+      "https://sece.ac.in/department-computer-science-engineering-2/"
+    ],
+    "confidence": 0.75,
+    "method": "qa_match",
+    "intents": [
+      "general"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:19:04.078319",
+    "session_id": "session_1763059641014",
+    "query": "phd persuing faculties",
+    "response": "Faculty with PhD include: Dr. R. Subha (HOD), Dr. V. S. Akshaya, Dr. H. Anandakumar (Professors), Dr. K. Saravana Kumar, Dr. S. Sampath Kumar, Dr. S. Yasotha (Associate Professors), Dr. Gowtham Chakra",
+    "sources": [
+      "faculty-file"
+    ],
+    "confidence": 0.6666666666666666,
+    "method": "qa_match",
+    "intents": [
+      "general"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:19:31.665997",
+    "session_id": "session_1763059641014",
+    "query": "phd pursuing faculties",
+    "response": "Faculty pursuing PhD include: Mr. R. Kirubakaran, Mr. P. Arun Prakash, Ms. A. Suganya Mahalakshmi, Ms. E. Saranya, Ms. K. Agalya, Mr. V. Lakshmanan, Mr. A. Mohanraj, Ms. J. Keerthika, Mr. B. Saravanan",
+    "sources": [
+      "faculty-file"
+    ],
+    "confidence": 1.0,
+    "method": "qa_match",
+    "intents": [
+      "general"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:20:00.101657",
+    "session_id": "session_1763059641014",
+    "query": "list the computing labs",
+    "response": "The available computing laboratories are: Bytes Laboratory, Full Stack Laboratory, Intel Unnati Artificial Intelligence Laboratory, Business Analytics Laboratory, Cloud Computing & Virtualization Labo",
+    "sources": [
+      "https://sece.ac.in/computing-labs/"
+    ],
+    "confidence": 0.6666666666666666,
+    "method": "qa_match",
+    "intents": [
+      "labs"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:20:21.146718",
+    "session_id": "session_1763059641014",
+    "query": "bytes lab",
+    "response": "66 desktops, 2 printers, 1 projector, 2 network switch 9U racks, and 4 network switch 24-port units.",
+    "sources": [
+      "https://sece.ac.in/computing-labs/"
+    ],
+    "confidence": 1.0,
+    "method": "qa_match",
+    "intents": [
+      "labs"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:20:34.316064",
+    "session_id": "session_1763059641014",
+    "query": "tell about bytes",
+    "response": "Dr. R. Subha is the Professor and Head of the CSE Department. She holds a PhD and has extensive experience in Computer Science and Engineering. As the HOD, she leads the department and oversees academ",
+    "sources": [
+      "https://sece.ac.in/department-computer-science-engineering-2/"
+    ],
+    "confidence": 0.6666666666666666,
+    "method": "qa_match",
+    "intents": [
+      "general"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:21:03.244945",
+    "session_id": "session_1763059641014",
+    "query": "who is dr Anandaraj",
+    "response": "Dr. A. Anandaraj is an Assistant Professor with 14 years experience specializing in Machine Learning, Data Analytics and Healthcare Analytics.",
+    "sources": [
+      "Source: user-provided bios"
+    ],
+    "confidence": 0.9491333961486816,
+    "method": "qa_match",
+    "intents": [
+      "general"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:21:15.965212",
+    "session_id": "session_1763059641014",
+    "query": "Sampath kumar",
+    "response": "Dr. S. Sampath Kumar is an Associate Professor with 16 years experience specializing in Deep Learning, ML, LLM and UAV systems.",
+    "sources": [
+      "Source: user-provided bios"
+    ],
+    "confidence": 0.8569166660308838,
+    "method": "qa_match",
+    "intents": [
+      "general"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:22:51.424369",
+    "session_id": "session_1763059641014",
+    "query": "tell about sampath kumar",
+    "response": "Dr. S. Sampath Kumar ” Associate Professor. Qualifications: M.Tech., Ph.D. Specialization: Theoretical Computation, Deep Learning, Generative AI, UAVs. 16 years experience; 25 publications; 3 patents;",
+    "sources": [
+      "user-provided bios"
+    ],
+    "confidence": 0.75,
+    "method": "qa_match",
+    "intents": [
+      "general"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:23:54.083821",
+    "session_id": "session_1763059641014",
+    "query": "agalya",
+    "response": "Ms. K. Agalya â€” Assistant Professor. Qualifications: M.Tech., (Ph.D) pursuing. Specialization: Wireless Sensor Networks, Image Processing, Web App Development, Quantum Computing. 12 years experience",
+    "sources": [
+      "user-provided bios"
+    ],
+    "confidence": 0.7012773752212524,
+    "method": "qa_match",
+    "intents": [
+      "general"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:24:44.545742",
+    "session_id": "session_1763059641014",
+    "query": "facilities of bytes lab",
+    "response": "66 desktops, 2 printers, 1 projector, 2 network switch 9U racks, and 4 network switch 24-port units.",
+    "sources": [
+      "https://sece.ac.in/computing-labs/"
+    ],
+    "confidence": 0.6666666666666666,
+    "method": "qa_match",
+    "intents": [
+      "labs"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:25:39.293355",
+    "session_id": "session_1763059641014",
+    "query": "What is the Bytes Laboratory?",
+    "response": "Bytes Lab is a Wi-Fi enabled computing laboratory with 66 desktop systems used to learn programming languages and data structures.",
+    "sources": [
+      "https://sece.ac.in/computing-labs/"
+    ],
+    "confidence": 1.0,
+    "method": "qa_match",
+    "intents": [
+      "labs"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:25:47.221019",
+    "session_id": "session_1763059641014",
+    "query": "What programming languages can students learn in Bytes Lab?",
+    "response": "Students learn C, C++, Java, Python.",
+    "sources": [
+      "https://sece.ac.in/computing-labs/"
+    ],
+    "confidence": 1.0,
+    "method": "qa_match",
+    "intents": [
+      "labs",
+      "events",
+      "academics"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:27:05.600860",
+    "session_id": "session_1763059641014",
+    "query": "what is the qualification of hod",
+    "response": "Dr. R. Subha holds a PhD degree and serves as Professor and Head of the CSE Department.",
+    "sources": [
+      "https://sece.ac.in/department-computer-science-engineering-2/"
+    ],
+    "confidence": 0.6666666666666666,
+    "method": "qa_match",
+    "intents": [
+      "faculty"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:28:05.515535",
+    "session_id": "session_1763059641014",
+    "query": "\"List the Assistant Professors in the department.",
+    "response": "The Assistant Professors are: Dr. Gowtham Chakravarthy, Dr. S. Ananthi, Dr. A. Anandaraj, Dr. M. Suriya, Dr. A. Sarfaraz Ahmed, Dr. H. Summia Parveen, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. J. Sreema",
+    "sources": [
+      "https://sece.ac.in/department-computer-science-engineering-2/"
+    ],
+    "confidence": 0.75,
+    "method": "qa_match",
+    "intents": [
+      "faculty"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:28:12.692978",
+    "session_id": "session_1763059641014",
+    "query": "secretary",
+    "response": "The CSE Department Office Secretary is Ms. K. Keerthana.",
+    "sources": [
+      "user-provided"
+    ],
+    "confidence": 0.6531888246536255,
+    "method": "qa_match",
+    "intents": [
+      "general"
+    ]
+  },
+  {
+    "timestamp": "2025-11-14T00:28:26.633120",
+    "session_id": "session_1763059641014",
+    "query": "how to contact cse department",
+    "response": "You can contact the department office via Ms. K. Keerthana at +91 4259 200374 or by email at cse_support@sece.ac.in.",
+    "sources": [
+      "user-provided"
+    ],
+    "confidence": 1.0,
+    "method": "qa_match",
+    "intents": [
+      "contact"
+    ]
+  }
+]

@@ -1,0 +1,1447 @@
+[
+  {
+    "question": "List the available computing laboratories.",
+    "answer": "The available computing laboratories are: Bytes Laboratory, Full Stack Laboratory, Intel Unnati Artificial Intelligence Laboratory, Business Analytics Laboratory, Cloud Computing & Virtualization Laboratory, and Code Studio Laboratory.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What laboratories are available in the department?",
+    "answer": "The department offers several laboratories including Programming Languages Lab, Data Structures Lab, Design and Analysis of Algorithms Lab, Software Engineering Lab, Operating Systems Lab, DBMS Lab, Full Stack Development Lab, AI & ML Lab, Data Science Lab, Cloud Computing Lab, Cyber Security Lab, and Blockchain Technologies Lab.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "What facilities do the computing labs provide?",
+    "answer": "The computing labs provide desktops, Wi-Fi, projectors, printers, and network switches to support hands-on learning.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What is the Bytes Laboratory?",
+    "answer": "Bytes Lab is a Wi-Fi enabled computing laboratory with 66 desktop systems used to learn programming languages and data structures.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "How many computers are available in Bytes Lab?",
+    "answer": "66 desktop systems with Core i3 processors.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What hardware does Bytes Lab include?",
+    "answer": "66 desktops, 2 printers, 1 projector, 2 network switch 9U racks, and 4 network switch 24-port units.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What programming languages can students learn in Bytes Lab?",
+    "answer": "Students learn C, C++, Java, Python.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What concepts are practiced in Bytes Lab?",
+    "answer": "Data Structures and Algorithms.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What is the Full Stack Laboratory used for?",
+    "answer": "It is used to learn data structures, algorithm design, databases, software engineering practices, and web technologies.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "How many systems does the Full Stack Laboratory have?",
+    "answer": "67 Core i3 desktop systems.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Is the Full Stack Lab Wi-Fi enabled?",
+    "answer": "Yes, the Full Stack Lab is Wi-Fi enabled.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What real-time applications can be developed in the Full Stack Lab?",
+    "answer": "Students develop real-time applications using full-stack technologies.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What is the Intel Unnati Artificial Intelligence Lab?",
+    "answer": "A dedicated Wi-Fi enabled lab with 68 systems for learning AI, ML, and Deep Learning.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What computer configuration is available in the AI lab?",
+    "answer": "68 computers with i7 processors.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What equipment does the AI lab have?",
+    "answer": "Projectors, printers, and 3 network switch 24-port units.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What topics are taught in the AI Lab?",
+    "answer": "AI algorithms, Machine Learning, and Deep Learning applications.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What is the purpose of the Business Analytics Lab?",
+    "answer": "It is used to work on data visualization, predictive modeling, and decision-making using real datasets.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "How many systems are in the Business Analytics Lab?",
+    "answer": "67 desktops with i3 processors.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What hardware does the Business Analytics Lab include?",
+    "answer": "A projector, 1 Wi-Fi router, 5 network switch 12U racks, and 5 network switch 24-port units.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What tools are typically used in the Business Analytics Lab?",
+    "answer": "Tools for data visualization, business analytics, and predictive modeling.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What is taught in the Cloud Computing Lab?",
+    "answer": "Operating systems, cloud-based technologies, cybersecurity, and blockchain applications.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "How many systems does the Cloud Lab have?",
+    "answer": "70 desktop systems.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What is the hardware configuration of the Cloud Lab?",
+    "answer": "Dell i7, 6th Gen, 16GB RAM, 128GB SSD, 500GB HDD.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What additional equipment does the Cloud Lab contain?",
+    "answer": "2 projectors, 2 network switch 9U racks, 4 network switch 24-port units.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Can students do hands-on cloud projects here?",
+    "answer": "Yes, the lab offers hands-on experience for cloud and cybersecurity projects.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What is the Code Studio Laboratory?",
+    "answer": "A large lab with 155 computers supporting practical learning in emerging technologies.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What types of systems are in the Code Studio Lab?",
+    "answer": "Core i7 systems (6th Gen, 128GB SSD, 500GB HDD, 16GB RAM) and Core i3 processors.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What equipment is available in the Code Studio Lab?",
+    "answer": "3 projectors and 9 network switch 24-port units.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "What is the purpose of the Code Studio Lab?",
+    "answer": "To help students develop domain-based skills in emerging technologies.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Which labs offer Wi-Fi connectivity?",
+    "answer": "Bytes Lab, Full Stack Lab, Intel Unnati AI Lab, Cloud Computing Lab.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Which labs are suitable for studying Artificial Intelligence?",
+    "answer": "Intel Unnati AI Lab and Code Studio Lab.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Which lab is best for Full Stack Development?",
+    "answer": "Full Stack Development Laboratory.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Where can students work on Blockchain Technologies?",
+    "answer": "Cloud Computing & Virtualization Laboratory.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Which lab has the highest number of systems?",
+    "answer": "Code Studio Laboratory with 155 systems.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Which lab has the highest configuration machines?",
+    "answer": "Cloud Computing Laboratory.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "In which lab can students practice Data Structures and Algorithms?",
+    "answer": "Bytes Laboratory and Full Stack Laboratory.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Do all labs support practical learning?",
+    "answer": "Yes, all laboratories support hands-on practical learning.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Are real-world datasets used in any lab?",
+    "answer": "Yes, in the Business Analytics Laboratory.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Are students able to work on emerging technologies?",
+    "answer": "Yes, especially in the Code Studio Lab and AI Lab.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Which lab is best for machine learning experiments?",
+    "answer": "Intel Unnati Artificial Intelligence Laboratory.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "Question",
+    "answer": "Answer",
+    "source": "Source"
+  },
+  {
+    "question": "Who is the Head of the Department?",
+    "answer": "Dr. R. Subha is the Professor and Head of the Department.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Tell me about Dr. R. Subha.",
+    "answer": "Dr. R. Subha is the Professor and Head of the CSE Department. She holds a PhD and has extensive experience in Computer Science and Engineering. As the HOD, she leads the department and oversees academic activities, faculty development, and student welfare.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Who is Dr. R. Subha?",
+    "answer": "Dr. R. Subha is the Professor and Head of the Computer Science & Engineering Department at SECE.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "What is the qualification of Dr. R. Subha?",
+    "answer": "Dr. R. Subha holds a PhD degree and serves as Professor and Head of the CSE Department.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Tell about the HOD.",
+    "answer": "Dr. R. Subha is the Professor and Head of the CSE Department. She holds a PhD and has extensive experience in Computer Science and Engineering. As the HOD, she leads the department and oversees academic activities, faculty development, and student welfare.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "List the Professors in the department.",
+    "answer": "The Professors are: Dr. V. S. Akshaya, Dr. H. Anandakumar.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "List the Associate Professors in the department.",
+    "answer": "The Associate Professors are: Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. S. Yasotha.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "List the Assistant Professors in the department.",
+    "answer": "The Assistant Professors are: Dr. Gowtham Chakravarthy, Dr. S. Ananthi, Dr. A. Anandaraj, Dr. M. Suriya, Dr. A. Sarfaraz Ahmed, Dr. H. Summia Parveen, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. J. Sreemathy, Dr. M. Praveen Kumar, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Mr. R. Giridharan, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Mr. B. Saravanan, Ms. J. Keerthika, Mr. A. Mohanraj, Ms. D. Mohanapriya, Mr. V. Lakshmanan, Ms. K. Agalya, Mr. M. Karthick Raja, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Mr. P. Arun Prakash, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "How many Professors are there in the department?",
+    "answer": "There are 2 Professors: Dr. V. S. Akshaya and Dr. H. Anandakumar.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "How many Associate Professors are there in the department?",
+    "answer": "There are 3 Associate Professors: Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, and Dr. S. Yasotha.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "How many Assistant Professors are there in the department?",
+    "answer": "There are 36 Assistant Professors.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "List all faculty members in the department.",
+    "answer": "The department faculty includes: Dr. R. Subha (HOD), Professors: Dr. V. S. Akshaya, Dr. H. Anandakumar; Associate Professors: Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. S. Yasotha; Assistant Professors: Dr. Gowtham Chakravarthy, Dr. S. Ananthi, Dr. A. Anandaraj, Dr. M. Suriya, Dr. A. Sarfaraz Ahmed, Dr. H. Summia Parveen, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. J. Sreemathy, Dr. M. Praveen Kumar, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Mr. R. Giridharan, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Mr. B. Saravanan, Ms. J. Keerthika, Mr. A. Mohanraj, Ms. D. Mohanapriya, Mr. V. Lakshmanan, Ms. K. Agalya, Mr. M. Karthick Raja, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Mr. P. Arun Prakash, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "List the female faculty members in the department.",
+    "answer": "The female faculty members are: Dr. R. Subha (HOD & Professor), Dr. V. S. Akshaya (Professor), Dr. S. Yasotha (Associate Professor), Dr. S. Ananthi (Assistant Professor), Dr. M. Suriya (Assistant Professor), Dr. H. Summia Parveen (Assistant Professor), Dr. J. Sreemathy (Assistant Professor), Dr. K. B. Sarmila (Assistant Professor), Ms. V. Niranjani (Assistant Professor), Ms. N. Saranya (Assistant Professor), Ms. S. Saradha (Assistant Professor), Ms. M. Kalaiselvi (Assistant Professor), Ms. N. Gayathri (Assistant Professor), Ms. B. Gomathi (Assistant Professor), Ms. J. Keerthika (Assistant Professor), Ms. D. Mohanapriya (Assistant Professor), Ms. K. Agalya (Assistant Professor), Ms. E. Saranya (Assistant Professor), Ms. A. Suganya Mahalakshmi (Assistant Professor), Ms. M. Abinaya (Assistant Professor), Ms. N. Priyanka (Assistant Professor), Ms. P. Anusha Devi (Assistant Professor), Ms. P. V. Arunasree (Assistant Professor).",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "List the male faculty members in the department.",
+    "answer": "The male faculty members are: Dr. H. Anandakumar (Professor), Dr. K. S. Saravana Kumar (Associate Professor), Dr. S. Sampath Kumar (Associate Professor), Dr. Gowtham Chakravarthy (Assistant Professor), Dr. A. Anandaraj (Assistant Professor), Dr. A. Sarfaraz Ahmed (Assistant Professor), Dr. S. Yuvaraj (Assistant Professor), Dr. K. Sureshkumar (Assistant Professor), Dr. M. Praveen Kumar (Assistant Professor), Mr. R. Giridharan (Assistant Professor), Mr. B. Saravanan (Assistant Professor), Mr. A. Mohanraj (Assistant Professor), Mr. V. Lakshmanan (Assistant Professor), Mr. M. Karthick Raja (Assistant Professor), Mr. P. Arun Prakash (Assistant Professor), Mr. R. Kirubakaran (Assistant Professor), Mr. K. Sabarigirivason (Assistant Professor).",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Who are the female faculties?",
+    "answer": "The female faculty members include Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Who are the male faculties?",
+    "answer": "The male faculty members include Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar, Mr. R. Giridharan, Mr. B. Saravanan, Mr. A. Mohanraj, Mr. V. Lakshmanan, Mr. M. Karthick Raja, Mr. P. Arun Prakash, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "List female PhD faculty members.",
+    "answer": "The female PhD holders are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "List male PhD faculty members.",
+    "answer": "The male PhD holders are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "How many female faculty members are there?",
+    "answer": "There are 23 female faculty members in the department.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "How many male faculty members are there?",
+    "answer": "There are 17 male faculty members in the department.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "How many female faculty have PhD?",
+    "answer": "8 female faculty members hold PhD degrees.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "How many male faculty have PhD?",
+    "answer": "9 male faculty members hold PhD degrees.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Who are the female professors?",
+    "answer": "The female professors are Dr. R. Subha and Dr. V. S. Akshaya.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Who are the male professors?",
+    "answer": "The male professor is Dr. H. Anandakumar.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "List all female faculty with PhD.",
+    "answer": "The female PhD holders are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "List all male faculty with PhD.",
+    "answer": "The male PhD holders are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Show female faculties.",
+    "answer": "The female faculty members are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Show male faculties.",
+    "answer": "The male faculty members are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar, Mr. R. Giridharan, Mr. B. Saravanan, Mr. A. Mohanraj, Mr. V. Lakshmanan, Mr. M. Karthick Raja, Mr. P. Arun Prakash, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Give me list of female faculty.",
+    "answer": "The female faculty members are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Give me list of male faculty.",
+    "answer": "The male faculty members are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar, Mr. R. Giridharan, Mr. B. Saravanan, Mr. A. Mohanraj, Mr. V. Lakshmanan, Mr. M. Karthick Raja, Mr. P. Arun Prakash, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "female faculties",
+    "answer": "The female faculty members are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "male faculties",
+    "answer": "The male faculty members are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar, Mr. R. Giridharan, Mr. B. Saravanan, Mr. A. Mohanraj, Mr. V. Lakshmanan, Mr. M. Karthick Raja, Mr. P. Arun Prakash, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "list them female",
+    "answer": "The female faculty members are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "PhD female faculty",
+    "answer": "The female PhD holders are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "PhD male faculty",
+    "answer": "The male PhD holders are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "female professors list",
+    "answer": "The female professors are Dr. R. Subha and Dr. V. S. Akshaya.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "male professors list",
+    "answer": "The male professor is Dr. H. Anandakumar.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "female assistant professors",
+    "answer": "The female assistant professors are: Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "male assistant professors",
+    "answer": "The male assistant professors are: Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar, Mr. R. Giridharan, Mr. B. Saravanan, Mr. A. Mohanraj, Mr. V. Lakshmanan, Mr. M. Karthick Raja, Mr. P. Arun Prakash, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Women in CSE department",
+    "answer": "There are 23 female faculty members in the CSE Department including Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Men in CSE department",
+    "answer": "There are 17 male faculty members in the CSE Department including Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar, Mr. R. Giridharan, Mr. B. Saravanan, Mr. A. Mohanraj, Mr. V. Lakshmanan, Mr. M. Karthick Raja, Mr. P. Arun Prakash, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "How many women faculty?",
+    "answer": "There are 23 female faculty members in the department.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "How many men faculty?",
+    "answer": "There are 17 male faculty members in the department.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Female faculty count",
+    "answer": "There are 23 female faculty members in the CSE Department.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Male faculty count",
+    "answer": "There are 17 male faculty members in the CSE Department.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "lady faculty members",
+    "answer": "The female faculty members are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "gentlemen faculty members",
+    "answer": "The male faculty members are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar, Mr. R. Giridharan, Mr. B. Saravanan, Mr. A. Mohanraj, Mr. V. Lakshmanan, Mr. M. Karthick Raja, Mr. P. Arun Prakash, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "Question",
+    "answer": "Answer",
+    "source": "Source"
+  },
+  {
+    "question": "Tell me about Mr. K. Sabarigirivason.",
+    "answer": "Mr. K. Sabarigirivason â€” Assistant Professor. Qualifications: B.E., M.E. Specialization: Artificial Intelligence. 2 years teaching experience; publications and IEEE conference presentations; active in FDPs.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Mr. R. Kirubakaran.",
+    "answer": "Mr. R. Kirubakaran â€” Assistant Professor. Qualifications: B.E., M.E. Specialization: Software Engineering, Learning Analytics. 11+ years teaching experience; pursuing Ph.D. at Anna University; 10+ publications (IEEE/Springer); industry consultancy experience; organized hackathons and FDPs; multiple certifications.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Mr. P. Arun Prakash.",
+    "answer": "Mr. P. Arun Prakash â€” Assistant Professor (Sl. G). Qualifications: M.E., (Ph.D) pursuing. Specialization: Networking, Cloud Computing, Network Security. 11 years in engineering education; departmental coordinator roles; 3 research papers and 2 patents; CCNA certified; member of ISTE, IAENG, IGEN.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. M. Abinaya.",
+    "answer": "Ms. M. Abinaya â€” Assistant Professor. Qualification: M.E. Specialization: AIML, Software Engineering, Networking, Edge AI. 2 years teaching experience; 6 research papers, 4 patents; received 'Star Performer' award; ISTE lifetime member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. A. Suganya Mahalakshmi.",
+    "answer": "Ms. A. Suganya Mahalakshmi â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Deep Learning, Machine Learning, AI & ML. 4 years teaching experience; university rank holder in UG; 3 conference articles; 1 Indian patent; Department Time-table coordinator.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. E. Saranya.",
+    "answer": "Ms. E. Saranya â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Cognitive Radio Networks, Edge Computing, Artificial Intelligence. 8 years teaching experience; 10+ research papers; Department Consultancy coordinator; ISTE life member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. K. Agalya.",
+    "answer": "Ms. K. Agalya â€” Assistant Professor. Qualifications: M.Tech., (Ph.D) pursuing. Specialization: Wireless Sensor Networks, Image Processing, Web App Development, Quantum Computing. 12 years experience; 6 research papers, 4 patents, 1 book chapter; ERP & Infrastructure coordinator.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Mr. V. Lakshmanan.",
+    "answer": "Mr. V. Lakshmanan â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Data Structures & Algorithms, Problem Solving in C, OOP; ML/DL research. 19 years total experience (10 years industry); 3 papers, 1 patent; ISTE life member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. D. Mohanapriya.",
+    "answer": "Ms. D. Mohanapriya â€” Assistant Professor. Qualification: M.E. Specialization: Artificial Intelligence, UI/UX Design. 3 years teaching experience; 4 IEEE papers, 5 patents; Wipro Certified Faculty (Java); Placement Internship coordinator; ISTE member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Mr. A. Mohanraj.",
+    "answer": "Mr. A. Mohanraj â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Data Structures, Algorithms Design, Automata Theory, AI/ML/DL. 11 years teaching experience; multiple Scopus papers, book chapters and patents; Placement & NBA Coordinator.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. J. Keerthika.",
+    "answer": "Ms. J. Keerthika â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Cognitive Radio Networks, WSN, DBMS, Machine Learning. 11 years teaching experience; 8 research papers, 4 patents; member of POSH & Women Welfare Committee.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Mr. B. Saravanan.",
+    "answer": "Mr. B. Saravanan â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Software Engineering, Full Stack Development, Advanced Java. 12 years teaching experience; 6 publications; 4 patents; contributes to Centre of Excellence on Full Stack Development.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. B. Gomathi.",
+    "answer": "Ms. B. Gomathi â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Cognitive Radio Networks, Machine Learning, Artificial Intelligence. 5 years teaching experience; IEEE papers, 4 patents, 3 books; ISTE life member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. N. Gayathri.",
+    "answer": "Ms. N. Gayathri â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: DBMS, OOP, Web Technology; interests in Cryptography & Network Security. 10 years experience (6 in Wipro); 8 IEEE papers; 6 patents; Wipro Certified Faculty.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. M. Kalaiselvi.",
+    "answer": "Ms. M. Kalaiselvi â€” Assistant Professor. Qualifications: B.Tech, M.E., (Ph.D) pursuing. Specialization: Cloud Computing, Software Testing, Data Science. 8 years teaching experience; published on cloud data/workload balancing; Microsoft .NET certified.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Mr. R. Giridharan.",
+    "answer": "Mr. R. Giridharan â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Data Structures & Algorithms, OOP, Competitive Programming. 8 years experience (1 year industry); ICPC mentor; ISTE life member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. S. Saradha.",
+    "answer": "Ms. S. Saradha â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Data Structures & Algorithms, Computer Vision. 11 years teaching experience; Smart India Hackathon mentor; top-performing NPTEL mentor; patent grant holder.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. N. Saranya.",
+    "answer": "Ms. N. Saranya â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Machine Learning, Deep Learning. 10 years teaching experience; guided Smart India Hackathon teams; ISTE life member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. V. Niranjani.",
+    "answer": "Ms. V. Niranjani â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: AI, ML, Data Science, Cognitive Computing, Programming. 14 years teaching experience; 17 publications, 2 patents; NBA Coordinator & Head of Technical Training; ISTE/IAENG member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. K. B. Sarmila.",
+    "answer": "Ms. K. B. Sarmila â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: Data Structures & Algorithms, Cryptography, Cloud Data Security, Software Engineering. 5 years experience; 6 international papers, 4 patents; University Rank Holder; Project & NBA Coordinator.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. M. Praveen Kumar.",
+    "answer": "Dr. M. Praveen Kumar â€” Assistant Professor (Sl.G). Qualifications: M.E., MBA, (Ph.D) pursuing. Specialization: Network Security, AI/ML, Data Structures. 12 years experience; 7 papers; 11 patents; IIC Ambassador; Innovations Head; IQAC/NAAC/IPR roles.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. J. Sreemathy.",
+    "answer": "Dr. J. Sreemathy â€” Assistant Professor (Sl. Gr). Qualifications: M.E., Ph.D. Specialization: Big Data Analytics, Machine Learning, Cloud Computing. 13 years experience; 20+ papers; 6 patents; certified trainer on Talend & Informatica; ISTE/IETE member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Mr. S. Yuvaraj.",
+    "answer": "Mr. S. Yuvaraj â€” Assistant Professor (Sl.G). Qualifications: M.E., (Ph.D) pursuing. Specialization: AI, ML, Cognitive Computing. 11 years experience; 17 publications; 6 patents; Board of Studies & CoE Full Stack coordinator; IEEE/ISTE member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. H. Summia Parveen.",
+    "answer": "Ms. H. Summia Parveen â€” Assistant Professor. Qualifications: M.E., (Ph.D) pursuing. Specialization: ML, Data Analytics, Healthcare, DBMS, Full Stack. 20+ papers; authored books & chapters; reviewer; Timetable Coordinator; IEEE/ISTE member.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. A. Sarfaraz Ahmed.",
+    "answer": "Dr. A. Sarfaraz Ahmed â€” Assistant Professor. Qualification: Ph.D. Specialization: Cybersecurity. 20 years teaching experience; 5 papers, 3 patents; certified Ethical Hacker; entrepreneur; government projects experience.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. M. Suriya.",
+    "answer": "Dr. M. Suriya â€” Assistant Professor. Qualification: Ph.D. Specialization: AI, DL, ML, Wireless Communication. 13 years experience; NVIDIA DLI Instructor & Ambassador; 30+ papers; 3 patents; authored books & chapters.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. A. Anandaraj.",
+    "answer": "Dr. A. Anandaraj â€” Assistant Professor. Qualifications: M.E., Ph.D. Specialization: Machine Learning, Data Analytics, Healthcare Analytics. 14 years experience; author of a Software Engineering book; UG Programme Coordinator.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. S. Ananthi.",
+    "answer": "Dr. S. Ananthi â€” Assistant Professor. Qualifications: M.E., Ph.D. Specialization: Deep Learning, Digital Twin, AI/ML, Cloud Computing. 8 years experience; 30+ papers; 10 patents; Intel Certified Instructor; Manager of CoE for Cloud Computing.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. Gowtham Chakravarthy.",
+    "answer": "Dr. D. Gowtham Chakravarthy â€” Assistant Professor. Qualifications: M.E., Ph.D. Specialization: Ad-hoc Networks, Cloud DevOps, Big Data, AI/ML, Web Mining. 10+ years experience; publications; reviewer/editor roles; professional awards.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. S. Yasotha.",
+    "answer": "Dr. S. Yasotha ” Associate Professor. Qualifications: M.E., Ph.D. Specialization: Wireless Sensor Networks, Web App Development, Computer Networks. 14 years experience; 10 publications; conference co-chair.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. S. Sampath Kumar.",
+    "answer": "Dr. S. Sampath Kumar ” Associate Professor. Qualifications: M.Tech., Ph.D. Specialization: Theoretical Computation, Deep Learning, Generative AI, UAVs. 16 years experience; 25 publications; 3 patents; DGCA-certified Drone Pilot Instructor.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. K. Saravana Kumar.",
+    "answer": "Dr. K. Saravana Kumar ” Associate Professor. Qualifications: M.Tech., Ph.D. Specialization: Cloud Computing, Data Analytics, AWS, Python. 17 years experience; SCOPUS publications; grant recipient.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. H. Anandakumar.",
+    "answer": "Dr. H. Anandakumar ” Professor. Qualifications: M.E., Ph.D. Specialization: Cognitive Radio Networks, Mobile Communications, Wireless Networks. 18 years experience; 170+ papers; 14 books/book chapters; multiple editorial roles.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. V. S. Akshaya.",
+    "answer": "Dr. V. S. Akshaya â€” Professor. Qualifications: M.E., Ph.D., PostDoc. Specialization: Business Intelligence, Data Science, Neuroscience. 19+ years experience; postdoc in Brazil; publications; trains students in foreign languages.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Dr. R. Subha.",
+    "answer": "Dr. R. Subha â€” Professor & Head, CSE. Qualifications: M.E., Ph.D. Specialization: Software Engineering, AI, NLP, Programming & Data Structures. 20+ years experience; 70+ papers; 12+ patents; guided PhD scholars; funded projects > â‚¹20 Lakhs; author of 'Master C Programming'.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "{Name}'s Qualifications?",
+    "answer": "{If present in bio: list qualifications; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "{Name}'s Areas of Specialization?",
+    "answer": "{If present in bio: list areas of specialization; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "How many years of teaching experience does {Name} have?",
+    "answer": "{If present in bio: number of years as stated; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Is {Name} pursuing or holding a PhD?",
+    "answer": "{If bio states 'pursuing Ph.D.' or 'Ph.D' then answer with that; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "How many publications does {Name} have (as listed)?",
+    "answer": "{If bio lists a count: provide that number; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "How many patents does {Name} have (as listed)?",
+    "answer": "{If bio lists a count: provide that number; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What departmental roles does {Name} hold?",
+    "answer": "{If bio lists roles/coordinator positions: list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What industry experience does {Name} have?",
+    "answer": "{If bio mentions industry years or projects: summarize; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What certifications does {Name} hold?",
+    "answer": "{If bio lists certifications (e.g., CCNA, Wipro, NVIDIA, Talend): list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What awards has {Name} received?",
+    "answer": "{If bio lists awards: list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What professional memberships does {Name} hold?",
+    "answer": "{If bio lists memberships (ISTE, IEEE, IAENG, etc.): list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What research interests does {Name} have?",
+    "answer": "{If bio lists research interests: list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Has {Name} led or guided industry/student projects?",
+    "answer": "{If bio mentions projects, consultancy or student guidance: summarize; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Has {Name} authored books or book chapters?",
+    "answer": "{If bio mentions books/book chapters: list titles or counts; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Which conferences has {Name} published/presented in?",
+    "answer": "{If bio cites venues like IEEE/Springer or conference names: list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Is {Name} a coordinator for any cell or committee?",
+    "answer": "{If bio lists committee/coordinator roles: list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What is {Name}'s highest qualification?",
+    "answer": "{If bio lists highest degree (Ph.D/M.E/M.Tech etc.): provide that; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Does {Name} have patents? If yes, how many?",
+    "answer": "{If bio gives a patent count: provide it; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Which lab/CoE is {Name} associated with?",
+    "answer": "{If bio mentions CoE or lab associations (e.g., CoE Full Stack, CoE Cloud): list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Has {Name} been a resource person or trainer externally?",
+    "answer": "{If bio mentions external trainings or invited talks: summarize; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Does {Name} have experience with consultancy or industry projects?",
+    "answer": "{If bio mentions consultancy, industry projects or companies: summarize; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Is {Name} recognized by any external organisations/company?",
+    "answer": "{If bio mentions recognitions like 'Infosys Bronze Partner Faculty', 'Virtusa awards', etc.: list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Which domains can {Name} supervise for student projects/thesis?",
+    "answer": "{If bio lists research interests/specializations: list likely domains; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Does {Name} have any notable certifications for teaching or tools?",
+    "answer": "{If bio lists certifications like NVIDIA DLI, Talend, CCNA, Wipro: list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Has {Name} mentored teams in hackathons or competitions?",
+    "answer": "{If bio mentions SIH, Smart India Hackathon, ICPC or other mentorship: state it; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What is {Name}'s contribution to curriculum/academic development?",
+    "answer": "{If bio mentions Board of Studies, NAAC, NBA, IQAC roles: list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Does {Name} collaborate with industry or companies?",
+    "answer": "{If bio mentions collaborations (Samsung, ABT Foods, Sakthi Group, Polaris, Virtusa, etc.): list them; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Does {Name} have any entrepreneurial experience?",
+    "answer": "{If bio mentions founding companies or startups (e.g., SIDESYNC): summarize; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Which teaching subjects/courses is {Name} likely to handle?",
+    "answer": "{If bio lists areas of specialization (DSA, AI, Cloud, DBMS, Web tech): map to likely courses; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Provide a short bio summary of {Name}.",
+    "answer": "{Pull the key points: title, qualifications, specialization, years of experience, notable achievements; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Is {Name} available for PhD supervision?",
+    "answer": "{If bio mentions guiding PhD scholars or PhD supervision explicitly: say yes and list details; otherwise: Not specified in the provided bio.}",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Who is Mr. K. Sabarigirivason?",
+    "answer": "Mr. K. Sabarigirivason is an Assistant Professor with 2 years of experience; his specialization area is Artificial Intelligence and he has published papers in IEEE conferences.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Mr. R. Kirubakaran?",
+    "answer": "Mr. R. Kirubakaran is an academician with 11 years experience, pursuing a Ph.D., specialized in Software Engineering, Learning Analytics and Educational Technology; he has 10+ publications and has worked on industry consultancy projects.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Mr. P. Arun Prakash?",
+    "answer": "Mr. P. Arun Prakash is an Assistant Professor (Sl.G) with 11 years experience, pursuing a Ph.D., specialized in Networking, Cloud Computing and Network Security; he has patents and department-level roles.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. M. Abinaya?",
+    "answer": "Ms. M. Abinaya is an Assistant Professor with 2 years experience specializing in AIML, Software Engineering, Networking, Edge AI, with 6 papers and 4 patents.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. A. Suganya Mahalakshmi?",
+    "answer": "Ms. A. Suganya Mahalakshmi is an Assistant Professor with 4 years experience, pursuing Ph.D., specializing in Deep Learning and ML, with research articles and Indian patent.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. E. Saranya?",
+    "answer": "Ms. E. Saranya is an Assistant Professor with 8 years experience, pursuing Ph.D., specializing in Cognitive Radio Networks, Edge Computing, Data Science and Artificial Intelligence.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. K. Agalya?",
+    "answer": "Ms. K. Agalya is an Assistant Professor with 12 years experience, pursuing Ph.D., specializing in Wireless Sensor Networks, Image Processing, Web Application Development and Quantum Computing.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Mr. V. Lakshmanan?",
+    "answer": "Mr. V. Lakshmanan is an Assistant Professor with 19 years of total experience (10 in industry, 9 in academics), pursuing Ph.D., specializing in DS & Algorithms, OOP, Machine Learning and Deep Learning.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. D. Mohanapriya?",
+    "answer": "Ms. D. Mohanapriya is an Assistant Professor with 3 years experience specializing in Artificial Intelligence, ML and UI/UX Design; she has IEEE publications and multiple patents.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Mr. A. Mohanraj?",
+    "answer": "Mr. A. Mohanraj is an Assistant Professor with 11 years experience, pursuing Ph.D., specializing in DS, Algorithms, Automata Theory, AI, ML and DL; he has multiple publications and patents.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. J. Keerthika?",
+    "answer": "Ms. J. Keerthika is an Assistant Professor with 11 years experience, pursuing Ph.D., specializing in Cognitive Radio Networks, WSN, DBMS and ML; she has papers and patents.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Mr. B. Saravanan?",
+    "answer": "Mr. B. Saravanan is an Assistant Professor with 12 years experience, pursuing Ph.D., specializing in Software Engineering, Full Stack Development, and Advanced Java.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. B. Gomathi?",
+    "answer": "Ms. B. Gomathi is an Assistant Professor pursuing Ph.D., specializing in Cognitive Radio Networks, AI and ML; she has IEEE papers, patents and authored books.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. N. Gayathri?",
+    "answer": "Ms. N. Gayathri is an Assistant Professor with 10 years experience, pursuing Ph.D., specializing in DBMS, OOPS, Web Technology; she has 8 IEEE papers and 6 patents.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. M. Kalaiselvi?",
+    "answer": "Ms. M. Kalaiselvi is an Assistant Professor with 8 years experience specializing in Cloud Computing, Software Testing and Data Science.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Mr. R. Giridharan?",
+    "answer": "Mr. R. Giridharan is an Assistant Professor with 8 years experience specializing in DS & Algorithms, OOP, Competitive Programming and is an ICPC mentor.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. S. Saradha?",
+    "answer": "Ms. S. Saradha is an Assistant Professor with 11 years experience, pursuing Ph.D., specializing in DS & Algorithms and Computer Vision; she has patents and top mentor awards.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. N. Saranya?",
+    "answer": "Ms. N. Saranya is an Assistant Professor with 10 years experience specializing in ML and DL; she has guided SIH teams.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. V. Niranjani?",
+    "answer": "Ms. V. Niranjani is an Assistant Professor with 14 years experience, pursuing Ph.D., specializing in AI, ML, Data Science and Cognitive Computing; she has 17 publications and 2 patents.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. K. B. Sarmila?",
+    "answer": "Ms. K. B. Sarmila is an Assistant Professor pursuing Ph.D., specializing in DS, Cryptography, Cloud Security and Software Engineering; she is a university rank holder with papers and patents.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. M. Praveen Kumar?",
+    "answer": "Dr. M. Praveen Kumar is an Assistant Professor (Sl.G) with 12 years experience specializing in Network Security, AI and ML; he has 11 patents and serves as IIC Ambassador.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. J. Sreemathy?",
+    "answer": "Dr. J. Sreemathy is an Assistant Professor (Sl.G) with 13 years experience specializing in Big Data Analytics, ML and Cloud Computing; she has 20 papers and 6 patents.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Mr. S. Yuvaraj?",
+    "answer": "Mr. S. Yuvaraj is an Assistant Professor (Sl.G) with 11 years experience, pursuing Ph.D., specializing in AI, ML and Cognitive Computing.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Ms. H. Summia Parveen?",
+    "answer": "Ms. H. Summia Parveen is an Assistant Professor pursuing Ph.D., specializing in ML, Data Analytics, Healthcare and DBMS; she has 20+ papers and authored multiple books.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. A. Sarfaraz Ahmed?",
+    "answer": "Dr. A. Sarfaraz Ahmed has 20 years experience specializing in Cybersecurity, Green Cloud Computing, Web Development and MIS; he is a certified Ethical Hacker.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. M. Suriya?",
+    "answer": "Dr. M. Suriya is an Assistant Professor with 13 years experience specializing in AI, ML, DL and Wireless Communication; she is an NVIDIA DLI Certified Instructor.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. A. Anandaraj?",
+    "answer": "Dr. A. Anandaraj is an Assistant Professor with 14 years experience specializing in Machine Learning, Data Analytics and Healthcare Analytics.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. S. Ananthi?",
+    "answer": "Dr. S. Ananthi is an Assistant Professor with 8 years experience specializing in Deep Learning, Digital Twin, AI, ML and Cloud Computing; she has 30+ papers and 10 patents.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. Gowtham Chakravarthy?",
+    "answer": "Dr. Gowtham Chakravarthy is an Assistant Professor with 10+ years experience specializing in Adhoc Networks, Cloud DevOps, AI, ML and Web Mining.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. S. Yasotha?",
+    "answer": "Dr. S. Yasotha is an Associate Professor with 14 years experience specializing in Wireless Sensor Networks, Computer Networks and Web Application Development.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. S. Sampath Kumar?",
+    "answer": "Dr. S. Sampath Kumar is an Associate Professor with 16 years experience specializing in Deep Learning, ML, LLM and UAV systems.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. K. Saravana Kumar?",
+    "answer": "Dr. K. Saravana Kumar is an Associate Professor with 17 years experience specializing in Cloud Computing, Data Analytics, AWS and Python.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. H. Anandakumar?",
+    "answer": "Dr. H. Anandakumar is a Professor with 18 years experience specializing in Big Data, Cognitive Radio Networks, Mobile Communications and Networking Protocols.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. V. S. Akshaya?",
+    "answer": "Dr. V. S. Akshaya is a Professor with 19+ years experience specializing in Business Intelligence, Data Science and Neuroscience.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Who is Dr. R. Subha?",
+    "answer": "Dr. R. Subha is the Professor & Head of CSE with 20+ years experience specializing in Software Engineering, AI, NLP and Data Structures.",
+    "source": "Source: user-provided bios"
+  },
+  {
+    "question": "Tell me about Ms. B. Suchithra.",
+    "answer": "Ms. B. Suchithra is an Assistant Professor in CSE with M.E., MBA., and pursuing Ph.D. She is a gold medalist in UG & PG, has 11 years of experience, 13 publications, 10 patents (2 granted), and authored books in AI and Cyber Security. Her specializations are Data Structures & Algorithms, OOP with Java, Networks, and Cyber Security. She is Wipro Certified, Intel Certified Instructor, Cybercrime Intervention Officer, and WiCyS faculty mentor.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Tell me about Mr. R. Karthick.",
+    "answer": "Mr. R. Karthick is an Assistant Professor in CSE with M.E. and pursuing Ph.D. in Galgotias University. His specializations include Algorithm Design, Optimization, Machine Learning, and NLP. He has 9 years academic and 2 years industry experience, 5 patents, 6 SCOPUS journal papers, 12 IEEE/ACM conference papers, and experience in Android, iOS, and web technologies.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What are the areas of specialization of Ms. B. Suchithra?",
+    "answer": "Data Structures & Algorithms, Object-Oriented Programming with Java, Networks, and Cyber Security.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What are the areas of specialization of Mr. R. Karthick?",
+    "answer": "Algorithm Design and Optimization, Machine Learning, and Natural Language Processing.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "How many years of experience does Ms. B. Suchithra have?",
+    "answer": "She has 11 years of teaching experience.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "How much experience does Mr. R. Karthick have?",
+    "answer": "He has 9 years of academic experience and 2 years of industry experience.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "How many patents does Ms. B. Suchithra have?",
+    "answer": "She has 10 patents, out of which 2 are granted.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "How many patents has Mr. R. Karthick filed?",
+    "answer": "He has filed 5 patents under the IPR, Govt. of India.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "How many publications does Ms. B. Suchithra have?",
+    "answer": "She has published 13 research papers.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "How many publications does Mr. R. Karthick have?",
+    "answer": "He has published 6 SCOPUS papers and 12 IEEE/ACM conference papers.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Has Ms. B. Suchithra authored any books?",
+    "answer": "Yes, she has authored two books in Artificial Intelligence and Cyber Security.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Is Ms. B. Suchithra certified by Intel?",
+    "answer": "Yes, she is an Intel Certified Instructor for Rendering Toolkit, Machine Learning, oneAPI SYCL Essentials, and CUDA to SYCL.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What certifications does Mr. R. Karthick hold?",
+    "answer": "He has NPTEL certifications in Cloud Computing and Python for Data Science and training in Outcome-Based Education (OBE).",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Is Ms. B. Suchithra involved in cybersecurity roles?",
+    "answer": "Yes, she is a Cybercrime Intervention Officer, Cybercrime Incident Responder, and Cyber Security Faculty.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Is Mr. R. Karthick involved in cybersecurity areas?",
+    "answer": "Indirectly, through ML and NLP domains relevant to cybersecurity research; he has patents and papers that support these areas.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Who are the Cyber Security specialization staff?",
+    "answer": "The Cyber Security specialization staff are Ms. B. Suchithra and Mr. R. Karthick.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Which faculty members belong to the Cyber Security domain?",
+    "answer": "Ms. B. Suchithra and Mr. R. Karthick belong to the Cyber Security domain.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What Cyber Security roles does Ms. B. Suchithra hold?",
+    "answer": "She is a Cybercrime Intervention Officer, Cybercrime Incident Responder, Intel Certified Instructor, Saptang Labs trained Cyber Security Faculty, and mentor for the WiCyS student chapter.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Does Ms. B. Suchithra mentor any cybersecurity groups?",
+    "answer": "Yes, she mentors the WiCySâ€“SECE Student Chapter and received $500 funding for its establishment.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What awards has Ms. B. Suchithra received?",
+    "answer": "She is a gold medalist in both UG and PG and has multiple recognitions as a mentor and cybersecurity trainer.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Is Mr. R. Karthick part of any professional societies?",
+    "answer": "Yes, he is a member of ACM, IAENG, IFERP, and ICSES.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Has Mr. R. Karthick conducted international training?",
+    "answer": "Yes, he conducted a two-week virtual training program for Kadiri University in Indonesia on problem solving and programming.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "What technologies does Mr. R. Karthick have expertise in?",
+    "answer": "He has expertise in Android development, Java technologies, iOS development, and web application frameworks.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Is Ms. B. Suchithra a certified faculty for industry technologies?",
+    "answer": "Yes, she is Wipro Certified, Intel Certified, and trained by Saptang Labs for Cyber Security.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Does Ms. B. Suchithra participate as a reviewer?",
+    "answer": "Yes, she is a reviewer for the International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME).",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "Who is the Head of the CSE Department?",
+    "answer": "The Head of the Department is Dr. R. Subha, Professor & Head of CSE.",
+    "source": "user-provided"
+  },
+  {
+    "question": "What is the contact number of the CSE Department HOD?",
+    "answer": "+91 4259 200370",
+    "source": "user-provided"
+  },
+  {
+    "question": "What is the email ID of the CSE Department HOD?",
+    "answer": "hodcse@sece.ac.in",
+    "source": "user-provid\nHow can I contact Dr. R. Subha?\""
+  },
+  {
+    "question": "Who is the CSE Department Office Secretary?",
+    "answer": "The CSE Department Office Secretary is Ms. K. Keerthana.",
+    "source": "user-provided"
+  },
+  {
+    "question": "What is the contact number of the CSE Department Office Secretary?",
+    "answer": "+91 4259 200374",
+    "source": "user-provided"
+  },
+  {
+    "question": "What is the email ID of the CSE Department Office Secretary?",
+    "answer": "cse_support@sece.ac.in",
+    "source": "user-provided"
+  },
+  {
+    "question": "How can I contact the CSE Department Office?",
+    "answer": "You can contact the department office via Ms. K. Keerthana at +91 4259 200374 or by email at cse_support@sece.ac.in.",
+    "source": "user-provided"
+  },
+  {
+    "question": "Contact details of CSE Department administration?",
+    "answer": "HOD: Dr. R. Subha (+91 4259 200370, hodcse@sece.ac.in). Office Secretary: Ms. K. Keerthana (+91 4259 200374, cse_support@sece.ac.in).",
+    "source": "user-provided"
+  },
+  {
+    "question": "Who handles administrative support for the CSE Department?",
+    "answer": "Administrative support is handled by Ms. K. Keerthana, the Department Office Secretary.",
+    "source": "user-provided"
+  },
+  {
+    "question": "What is the official email to reach the CSE Department?",
+    "answer": "hodcse@sece.ac.in (HOD) or cse_support@sece.ac.in (Office Secretary).",
+    "source": "user-provided"
+  },
+  {
+    "question": "Whom should I contact for general support in the CSE Department?",
+    "answer": "For general support, contact the Department Office Secretary Ms. K. Keerthana at cse_support@sece.ac.in.",
+    "source": "user-provided"
+  },
+  {
+    "question": "What is the total number of faculty in the CSE Department?",
+    "answer": "There are 40 faculty members in the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "How many female faculty members are in the CSE Department?",
+    "answer": "There are 23 female faculty members in the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "How many male faculty members are in the CSE Department?",
+    "answer": "There are 17 male faculty members in the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "Give the count of male and female staff in the CSE Department.",
+    "answer": "There are 17 male staff members and 23 female staff members in the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "How many teaching staff belong to each gender category in the CSE Department?",
+    "answer": "Female: 23, Male: 17.",
+    "source": "user-provided"
+  },
+  {
+    "question": "Provide the gender distribution of CSE faculty.",
+    "answer": "The CSE Department has 23 female faculty members and 17 male faculty members.",
+    "source": "user-provided"
+  },
+  {
+    "question": "What is the number of Ph.D. completed faculty in the CSE department?",
+    "answer": "There are 13 faculty members who have completed their Ph.D.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "How many faculty members are currently pursuing their Ph.D.?",
+    "answer": "A total of 21 faculty members are currently pursuing their Ph.D.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "List the faculty who have completed their Ph.D.",
+    "answer": "The Ph.D. completed faculty are: Dr. M. Praveen Kumar, Dr. J. Sreemathy, Dr. A. Sarfaraz Ahmed, Dr. M. Suriya, Dr. A. Anandaraj, Dr. S. Ananthi, Dr. D. Gowtham Chakravarthy, Dr. S. Yasotha, Dr. S. Sampath Kumar, Dr. K. Saravana Kumar, Dr. H. Anandakumar, Dr. V. S. Akshaya, and Dr. R. Subha.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "List the faculty members who are currently pursuing their Ph.D.",
+    "answer": "The faculty pursuing Ph.D. are: Mr. R. Kirubakaran, Mr. P. Arun Prakash, Ms. A. Suganya Mahalakshmi, Ms. E. Saranya, Ms. K. Agalya, Mr. V. Lakshmanan, Mr. A. Mohanraj, Ms. J. Keerthika, Mr. B. Saravanan, Ms. B. Gomathi, Ms. N. Gayathri, Ms. M. Kalaiselvi, Mr. R. Giridharan, Ms. S. Saradha, Ms. N. Saranya, Ms. V. Niranjani, Ms. K. B. Sarmila, Mr. S. Yuvaraj, Ms. H. Summia Parveen, Mr. R. Karthick, and Ms. B. Suchithra.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "How many total faculty members have either completed or are pursuing Ph.D.?",
+    "answer": "A total of 34 faculty members either completed or are pursuing a Ph.D.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "Who is the most experienced Ph.D. faculty in the department?",
+    "answer": "Based on the provided data, Dr. V. S. Akshaya has over 19+ years of experience, and Dr. H. Anandakumar has 18+ years, placing them among the most experienced.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "Do all faculty members have postgraduate qualifications?",
+    "answer": "Yes, every faculty member listed holds a postgraduate degree such as M.E., M.Tech, or equivalent.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "How many Ph.D. pursuing faculty are Assistant Professors?",
+    "answer": "Most of the 21 Ph.D.-pursuing faculty are Assistant Professors based on the provided profiles.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "Which faculty are specializing in Machine Learning and also pursuing Ph.D.?",
+    "answer": "ML-specialized faculty pursuing Ph.D. include: Ms. A. Suganya Mahalakshmi, Ms. E. Saranya, Ms. B. Gomathi, Ms. N. Saranya, Ms. V. Niranjani, Ms. K. B. Sarmila, Mr. S. Yuvaraj, Ms. H. Summia Parveen, and Mr. R. Karthick.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "Which faculty members specialize in Cyber Security?",
+    "answer": "Cyber Security-specialized faculty include: Ms. B. Suchithra, Dr. A. Sarfaraz Ahmed, Ms. K. B. Sarmila, Mr. P. Arun Prakash, and Mr. R. Karthick (NLP + ML roles supporting security).",
+    "source": "faculty-file"
+  },
+  {
+    "question": "Who are the Ph.D. completed female faculty?",
+    "answer": "Female Ph.D. holders include: Dr. J. Sreemathy, Dr. M. Suriya, Dr. A. Anandaraj, Dr. S. Ananthi, Dr. S. Yasotha, Dr. V. S. Akshaya, and Dr. R. Subha.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "Who are the male faculty who have completed Ph.D.?",
+    "answer": "Male Ph.D. holders include: Dr. M. Praveen Kumar, Dr. A. Sarfaraz Ahmed, Dr. D. Gowtham Chakravarthy, Dr. S. Sampath Kumar, Dr. K. Saravana Kumar, and Dr. H. Anandakumar.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "Which faculty pursuing Ph.D. also hold administrative roles?",
+    "answer": "The faculty include: Mr. P. Arun Prakash (Exam Cell Coordinator, COE CC Coordinator), Mr. A. Mohanraj (Placement + NBA Coordinator), Ms. V. Niranjani (NBA, NAAC Coordinator), Ms. K. B. Sarmila (Project + NBA Coordinator), Mr. S. Yuvaraj (BOS Coordinator, CoE Full Stack).",
+    "source": "faculty-file"
+  },
+  {
+    "question": "hod contact",
+    "answer": "You can contact Dr. R. Subha at +91 4259 200370 or via email at hodcse@sece.ac.in.",
+    "source": "user-provided"
+  },
+  {
+    "question": "head contact",
+    "answer": "You can contact Dr. R. Subha at +91 4259 200370 or via email at hodcse@sece.ac.in.",
+    "source": "user-provided"
+  },
+  {
+    "question": "hod phone",
+    "answer": "The HOD contact number is +91 4259 200370",
+    "source": "user-provided"
+  },
+  {
+    "question": "hod email",
+    "answer": "hodcse@sece.ac.in",
+    "source": "user-provided"
+  },
+  {
+    "question": "hod mail",
+    "answer": "hodcse@sece.ac.in",
+    "source": "user-provided"
+  },
+  {
+    "question": "contact hod",
+    "answer": "You can contact Dr. R. Subha at +91 4259 200370 or via email at hodcse@sece.ac.in.",
+    "source": "user-provided"
+  },
+  {
+    "question": "total faculty",
+    "answer": "There are 40 faculty members in the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "total staff",
+    "answer": "There are 40 faculty members in the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "number of faculty",
+    "answer": "There are 40 faculty members in the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "how many faculty",
+    "answer": "There are 40 faculty members in the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "female faculty",
+    "answer": "The female faculty members are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "user-provided"
+  },
+  {
+    "question": "male faculty",
+    "answer": "The male faculty members are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar, Mr. R. Giridharan, Mr. B. Saravanan, Mr. A. Mohanraj, Mr. V. Lakshmanan, Mr. M. Karthick Raja, Mr. P. Arun Prakash, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "user-provided"
+  },
+  {
+    "question": "female staff",
+    "answer": "The female faculty members are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "user-provided"
+  },
+  {
+    "question": "male staff",
+    "answer": "The male faculty members are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar, Mr. R. Giridharan, Mr. B. Saravanan, Mr. A. Mohanraj, Mr. V. Lakshmanan, Mr. M. Karthick Raja, Mr. P. Arun Prakash, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "user-provided"
+  },
+  {
+    "question": "women faculty",
+    "answer": "The female faculty members are: Dr. R. Subha, Dr. V. S. Akshaya, Dr. S. Yasotha, Dr. S. Ananthi, Dr. M. Suriya, Dr. H. Summia Parveen, Dr. J. Sreemathy, Dr. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Ms. J. Keerthika, Ms. D. Mohanapriya, Ms. K. Agalya, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree.",
+    "source": "user-provided"
+  },
+  {
+    "question": "men faculty",
+    "answer": "The male faculty members are: Dr. H. Anandakumar, Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. Gowtham Chakravarthy, Dr. A. Anandaraj, Dr. A. Sarfaraz Ahmed, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. M. Praveen Kumar, Mr. R. Giridharan, Mr. B. Saravanan, Mr. A. Mohanraj, Mr. V. Lakshmanan, Mr. M. Karthick Raja, Mr. P. Arun Prakash, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "user-provided"
+  },
+  {
+    "question": "labs",
+    "answer": "The available computing laboratories are: Bytes Laboratory, Full Stack Laboratory, Intel Unnati Artificial Intelligence Laboratory, Business Analytics Laboratory, Cloud Computing & Virtualization Laboratory, and Code Studio Laboratory.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "laboratories",
+    "answer": "The available computing laboratories are: Bytes Laboratory, Full Stack Laboratory, Intel Unnati Artificial Intelligence Laboratory, Business Analytics Laboratory, Cloud Computing & Virtualization Laboratory, and Code Studio Laboratory.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "lab facilities",
+    "answer": "The computing labs provide desktops, Wi-Fi, projectors, printers, and network switches to support hands-on learning.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "ai lab",
+    "answer": "Intel Unnati Artificial Intelligence Lab - A dedicated Wi-Fi enabled lab with 68 systems (i7 processors) for learning AI, ML, and Deep Learning.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "cloud lab",
+    "answer": "Cloud Computing & Virtualization Laboratory - 70 desktop systems (Dell i7, 6th Gen, 16GB RAM) for cloud-based technologies, cybersecurity, and blockchain applications.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "bytes lab",
+    "answer": "Bytes Lab - Wi-Fi enabled computing laboratory with 66 desktop systems (Core i3) used to learn programming languages (C, C++, Java, Python) and data structures.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "full stack lab",
+    "answer": "Full Stack Laboratory - 67 Core i3 desktop systems, Wi-Fi enabled, used for data structures, algorithm design, databases, software engineering, and web technologies.",
+    "source": "https://sece.ac.in/computing-labs/"
+  },
+  {
+    "question": "professors",
+    "answer": "The Professors are: Dr. V. S. Akshaya, Dr. H. Anandakumar.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "associate professors",
+    "answer": "The Associate Professors are: Dr. K. S. Saravana Kumar, Dr. S. Sampath Kumar, Dr. S. Yasotha.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "assistant professors",
+    "answer": "There are 36 Assistant Professors in the department.",
+    "source": "https://sece.ac.in/department-computer-science-engineering-2/"
+  },
+  {
+    "question": "who is hod of cse",
+    "answer": "Dr. R. Subha is the Professor & Head of the CSE Department. She specializes in Software Engineering, AI, NLP, and Data Structures with 20+ years of experience.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "tell me about dr subha",
+    "answer": "Dr. R. Subha is the Professor & Head of CSE with 20+ years experience, specializing in Software Engineering, AI, NLP and Data Structures. She has 70+ publications, 12+ patents, guided PhD scholars, and authored 'Master C Programming'.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "about dr. subha",
+    "answer": "Dr. R. Subha is the Professor & Head of CSE with 20+ years experience, specializing in Software Engineering, AI, NLP and Data Structures. She has 70+ publications, 12+ patents, guided PhD scholars, and authored 'Master C Programming'.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "dr subha profile",
+    "answer": "Dr. R. Subha is the Professor & Head of CSE with 20+ years experience, specializing in Software Engineering, AI, NLP and Data Structures. She has 70+ publications, 12+ patents, guided PhD scholars, and authored 'Master C Programming'.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "phd faculties",
+    "answer": "Faculty with PhD include: Dr. R. Subha (HOD), Dr. V. S. Akshaya, Dr. H. Anandakumar (Professors), Dr. K. Saravana Kumar, Dr. S. Sampath Kumar, Dr. S. Yasotha (Associate Professors), Dr. Gowtham Chakravarthy, Dr. S. Ananthi, Dr. A. Anandaraj, Dr. M. Suriya, Dr. A. Sarfaraz Ahmed, Dr. H. Summia Parveen, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. J. Sreemathy, Dr. M. Praveen Kumar.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "faculty with phd",
+    "answer": "Faculty with PhD include: Dr. R. Subha (HOD), Dr. V. S. Akshaya, Dr. H. Anandakumar (Professors), Dr. K. Saravana Kumar, Dr. S. Sampath Kumar, Dr. S. Yasotha (Associate Professors), Dr. Gowtham Chakravarthy, Dr. S. Ananthi, Dr. A. Anandaraj, Dr. M. Suriya, Dr. A. Sarfaraz Ahmed, Dr. H. Summia Parveen, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. J. Sreemathy, Dr. M. Praveen Kumar.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "phd pursuing faculties",
+    "answer": "Faculty pursuing PhD include: Mr. R. Kirubakaran, Mr. P. Arun Prakash, Ms. A. Suganya Mahalakshmi, Ms. E. Saranya, Ms. K. Agalya, Mr. V. Lakshmanan, Mr. A. Mohanraj, Ms. J. Keerthika, Mr. B. Saravanan, Ms. B. Gomathi, Ms. N. Gayathri, Ms. M. Kalaiselvi, Mr. R. Giridharan, Ms. S. Saradha, Ms. N. Saranya, Ms. V. Niranjani, Ms. K. B. Sarmila.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "faculty pursuing phd",
+    "answer": "Faculty pursuing PhD include: Mr. R. Kirubakaran, Mr. P. Arun Prakash, Ms. A. Suganya Mahalakshmi, Ms. E. Saranya, Ms. K. Agalya, Mr. V. Lakshmanan, Mr. A. Mohanraj, Ms. J. Keerthika, Mr. B. Saravanan, Ms. B. Gomathi, Ms. N. Gayathri, Ms. M. Kalaiselvi, Mr. R. Giridharan, Ms. S. Saradha, Ms. N. Saranya, Ms. V. Niranjani, Ms. K. B. Sarmila.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "faculties doing phd",
+    "answer": "Faculty pursuing PhD include: Mr. R. Kirubakaran, Mr. P. Arun Prakash, Ms. A. Suganya Mahalakshmi, Ms. E. Saranya, Ms. K. Agalya, Mr. V. Lakshmanan, Mr. A. Mohanraj, Ms. J. Keerthika, Mr. B. Saravanan, Ms. B. Gomathi, Ms. N. Gayathri, Ms. M. Kalaiselvi, Mr. R. Giridharan, Ms. S. Saradha, Ms. N. Saranya, Ms. V. Niranjani, Ms. K. B. Sarmila.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "pursuing phd",
+    "answer": "Faculty pursuing PhD include: Mr. R. Kirubakaran, Mr. P. Arun Prakash, Ms. A. Suganya Mahalakshmi, Ms. E. Saranya, Ms. K. Agalya, Mr. V. Lakshmanan, Mr. A. Mohanraj, Ms. J. Keerthika, Mr. B. Saravanan, Ms. B. Gomathi, Ms. N. Gayathri, Ms. M. Kalaiselvi, Mr. R. Giridharan, Ms. S. Saradha, Ms. N. Saranya, Ms. V. Niranjani, Ms. K. B. Sarmila.",
+    "source": "faculty-file"
+  },
+  {
+    "question": "hod",
+    "answer": "Dr. R. Subha is the Professor & Head of the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "head of department",
+    "answer": "Dr. R. Subha is the Professor & Head of the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "head",
+    "answer": "Dr. R. Subha is the Professor & Head of the CSE Department.",
+    "source": "user-provided"
+  },
+  {
+    "question": "faculties",
+    "answer": "The department has 40 faculty members: Dr. R. Subha (HOD), Dr. V. S. Akshaya, Dr. H. Anandakumar (Professors), Dr. K. Saravana Kumar, Dr. S. Sampath Kumar, Dr. S. Yasotha (Associate Professors), Dr. Gowtham Chakravarthy, Dr. S. Ananthi, Dr. A. Anandaraj, Dr. M. Suriya, Dr. A. Sarfaraz Ahmed, Dr. H. Summia Parveen, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. J. Sreemathy, Dr. M. Praveen Kumar, Ms. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Mr. R. Giridharan, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Mr. B. Saravanan, Ms. J. Keerthika, Mr. A. Mohanraj, Ms. D. Mohanapriya, Mr. V. Lakshmanan, Ms. K. Agalya, Mr. M. Karthick Raja, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Mr. P. Arun Prakash, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "user-provided"
+  },
+  {
+    "question": "all faculties",
+    "answer": "The department has 40 faculty members: Dr. R. Subha (HOD), Dr. V. S. Akshaya, Dr. H. Anandakumar (Professors), Dr. K. Saravana Kumar, Dr. S. Sampath Kumar, Dr. S. Yasotha (Associate Professors), Dr. Gowtham Chakravarthy, Dr. S. Ananthi, Dr. A. Anandaraj, Dr. M. Suriya, Dr. A. Sarfaraz Ahmed, Dr. H. Summia Parveen, Dr. S. Yuvaraj, Dr. K. Sureshkumar, Dr. J. Sreemathy, Dr. M. Praveen Kumar, Ms. K. B. Sarmila, Ms. V. Niranjani, Ms. N. Saranya, Ms. S. Saradha, Mr. R. Giridharan, Ms. M. Kalaiselvi, Ms. N. Gayathri, Ms. B. Gomathi, Mr. B. Saravanan, Ms. J. Keerthika, Mr. A. Mohanraj, Ms. D. Mohanapriya, Mr. V. Lakshmanan, Ms. K. Agalya, Mr. M. Karthick Raja, Ms. E. Saranya, Ms. A. Suganya Mahalakshmi, Ms. M. Abinaya, Mr. P. Arun Prakash, Ms. N. Priyanka, Ms. P. Anusha Devi, Ms. P. V. Arunasree, Mr. R. Kirubakaran, Mr. K. Sabarigirivason.",
+    "source": "user-provided"
+  },
+  {
+    "question": "akshaya",
+    "answer": "Dr. V. S. Akshaya is a Professor with 19+ years experience, postdoc in Brazil, specializing in Business Intelligence, Data Science and Neuroscience. She trains students in foreign languages.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "dr akshaya",
+    "answer": "Dr. V. S. Akshaya is a Professor with 19+ years experience, postdoc in Brazil, specializing in Business Intelligence, Data Science and Neuroscience. She trains students in foreign languages.",
+    "source": "user-provided bios"
+  },
+  {
+    "question": "tell about akshaya",
+    "answer": "Dr. V. S. Akshaya is a Professor with 19+ years experience, postdoc in Brazil, specializing in Business Intelligence, Data Science and Neuroscience. She trains students in foreign languages.",
+    "source": "user-provided bios"
+  }
+]

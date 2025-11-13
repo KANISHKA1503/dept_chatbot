@@ -1,0 +1,747 @@
+{
+  "faculty": [
+    {
+      "name": "Dr.R.Subha Professor",
+      "position": "Head of Department"
+    },
+    {
+      "name": "Dr. R.Subha",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. V.S.Akshaya",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. H.Anandakumar",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. K.Saravana Kumar Associate",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. S.Sampath Kumar Associate",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. S.K.Harikarthik Associate",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. S.Yasotha Associate",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. Gowtham Chakravarthy Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. S.Ananthi Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. A.Anandaraj Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. M.Suriya Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. A.Sarfaraz Ahmed Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. H.Summia Parveen Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. S.Yuvaraj Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. K.Sureshkumar Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. J.Sreemathy Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. M.Praveen Kumar Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. K.B.Sarmila Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. V.Niranjani Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. N.Saranya Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. S.Saradha Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. R.Giridharan Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. M.Kalaiselvi Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. N.Gayathri Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. B.Gomathi Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. B.Saravanan Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. J.Keerthika Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. B.Suchithra Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. A.Mohanraj Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. D.Mohanapriya Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. V.Lakshmanan Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. K.Agalya Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. M.Karthick Raja Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. E.Saranya Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. A.Suganya Mahalakshmi Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. M.Abinaya Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. P.Arun Prakash Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. N.Priyanka Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. P.Anusha Devi Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. P.V. Arunasree Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. R.Kirubakaran Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. K.Sabarigirivason Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. K.Saravanakumar works as an Associate",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr. S. SAMPATH KUMAR is an accomplished",
+      "position": "Associate Professor"
+    },
+    {
+      "name": "Ms. Summia Parveen is serving as Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. S. Yuvaraj serves as an Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. J. SREEMATHY serves as an Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. M.Praveen Kumar is an Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. Kalaiselvi Working as an Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. B. Saravanan is an Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. J.Keerthika serves as an Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. K.Agalya serves as an Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. E.Saranya serves as an Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. M. Abinaya is working as an Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Mr. P. Arun Prakash works as an Assistant",
+      "position": "Professor"
+    },
+    {
+      "name": "Ms. A.MAHALAKSHMI serves as an Assistant",
+      "position": "professor"
+    },
+    {
+      "name": "Mr. K. Sabarigirivason is working as an",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "department Dr.R.Subha",
+      "position": "Professor"
+    },
+    {
+      "name": "EMBERS Dr.V.S.Akshaya",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr.H.Anandakumar",
+      "position": "Professor"
+    },
+    {
+      "name": "Dr.K.Saravana Kumar",
+      "position": "Associate Professor"
+    },
+    {
+      "name": "Dr.S.Sampath Kumar",
+      "position": "Associate Professor"
+    },
+    {
+      "name": "Dr.S.K.Harikarthik",
+      "position": "Associate Professor"
+    },
+    {
+      "name": "Dr.S.Yasotha",
+      "position": "Associate Professor"
+    },
+    {
+      "name": "Dr.Gowtham Chakravarthy",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Dr.S.Ananthi",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Dr.A.Anandaraj",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Dr.M.Suriya",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Dr.A.Sarfaraz Ahmed",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Dr.H.Summia Parveen",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Dr.S.Yuvaraj",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Dr.K.Sureshkumar",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Dr.J.Sreemathy",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Dr.M.Praveen Kumar",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Dr.K.B.Sarmila",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.V.Niranjani",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.N.Saranya",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.S.Saradha",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Mr.R.Giridharan",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.M.Kalaiselvi",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.N.Gayathri",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.B.Gomathi",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Mr.B.Saravanan",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.J.Keerthika",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.B.Suchithra",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Mr.A.Mohanraj",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.D.Mohanapriya",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Mr.V.Lakshmanan",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.K.Agalya",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Mr.M.Karthick Raja",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.E.Saranya",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.A.Suganya Mahalakshmi",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.M.Abinaya",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Mr.P.Arun Prakash",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.N.Priyanka",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.P.Anusha Devi",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Ms.P.V. Arunasree",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Mr.R.Kirubakaran",
+      "position": "Assistant Professor"
+    },
+    {
+      "name": "Mr.K.Sabarigirivason",
+      "position": "Assistant Professor"
+    }
+  ],
+  "labs": [
+    {
+      "name": "Sri Eshwar Engineering College Skip to content Laboratory",
+      "url": "https://sece.ac.in/computing-labs/"
+    },
+    {
+      "name": "Facilities COMPUTING FACILITIES Bytes Laboratory",
+      "url": "https://sece.ac.in/computing-labs/"
+    },
+    {
+      "name": "Full Stack Laboratory",
+      "url": "https://sece.ac.in/computing-labs/"
+    },
+    {
+      "name": "Intel Unnati Artificial Intelligence Laboratory",
+      "url": "https://sece.ac.in/computing-labs/"
+    },
+    {
+      "name": "Business Analytics Laboratory",
+      "url": "https://sece.ac.in/computing-labs/"
+    },
+    {
+      "name": "In Business Analytics Laboratory",
+      "url": "https://sece.ac.in/computing-labs/"
+    },
+    {
+      "name": "Cloud Computing & Virtualization Laboratory",
+      "url": "https://sece.ac.in/computing-labs/"
+    },
+    {
+      "name": "Cloud Computing Laboratory",
+      "url": "https://sece.ac.in/computing-labs/"
+    },
+    {
+      "name": "Code Studio Laboratory",
+      "url": "https://sece.ac.in/computing-labs/"
+    },
+    {
+      "name": "Bytes Laboratory",
+      "url": "https://sece.ac.in/computing-labs/"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "rd year CCE Students",
+      "description": "5th postion among 2340 participants",
+      "url": "https://sece.ac.in/cse-student-achievements/"
+    },
+    {
+      "title": "Sakthi Narayanan R, Pagalavan M, and Naveen Kumar S",
+      "description": "10th in Tamil Nadu & 90th in India, continuing SECE’s streak of excellence",
+      "url": "https://sece.ac.in/cse-student-achievements/"
+    },
+    {
+      "title": "CSE",
+      "description": "Student-Achievements - Sri Eshwar Engineering College",
+      "url": "https://sece.ac.in/cse-student-achievements/"
+    },
+    {
+      "title": "Samartha",
+      "description": "36 Hours National Level Hackathon",
+      "url": "https://sece.ac.in/cse-student-achievements/"
+    },
+    {
+      "title": "Dhruva Winner",
+      "description": "AI Doom (Paper Presentation)",
+      "url": "https://sece.ac.in/cse-student-achievements/"
+    },
+    {
+      "title": "Expected Cut",
+      "description": "off *Taluk *District *Degree Course *UGPGLateralCourse Interested: *Select Your CourseB",
+      "url": "https://sece.ac.in/cse-student-achievements/"
+    }
+  ],
+  "events": [
+    {
+      "date": "October 27, 2025",
+      "title": "My Mentor My Inspiration October",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "September 29, 2025",
+      "title": "Navaratri Dandiya September",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "September 26, 2025",
+      "title": "Freshwarites October",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "October 25, 2025",
+      "title": "Animate",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "October 15, 2025",
+      "title": "A Comprehensive Self-Defense Training Session October",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "September 27, 2025",
+      "title": "Internal Smart India Hackathon September",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "September 21, 2025",
+      "title": "Engineers Day Celebration September",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "September 04, 2025",
+      "title": "Onam Celebration August",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "August 26, 2025",
+      "title": "Ganesh Chathurthi Celebrations August",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "August 15, 2025",
+      "title": "Independence Day Celebration August",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "August 04, 2025",
+      "title": "Mathematical Logic In AI August",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "July 31, 2025",
+      "title": "FDP on Value Of Education July",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "July 28, 2025",
+      "title": "World Nature Conservation Day July",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "July 26, 2025",
+      "title": "Crafting Innovators A Road Map Through Skill Mapping July",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "July 17, 2025",
+      "title": "C Programming Contest Loop Fest",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "July 03, 2025",
+      "title": "Obe Awareness And Attainment Process July",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "June 21, 2025",
+      "title": "International Yoga Day June",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "June 13, 2025",
+      "title": "Fathers Day Celebration June",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 30, 2025",
+      "title": "Academic Council Meeting May",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10, 2025",
+      "title": "Freshthon",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 16, 2025",
+      "title": "Deep Dive Into STL and Lambda Techniques in C",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 24, 2025",
+      "title": "Project Review on ROBO AI May",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "July 02, 2025",
+      "title": "Build",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 24, 2025",
+      "title": "Project Review on ROBO AI May",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "July 03, 2025",
+      "title": "Obe Awareness And Attainment Process June",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "July 04, 2025",
+      "title": "Transforming Data into Decision Data Science and Visualization April",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "August 04, 2025",
+      "title": "Mathematical Logic In AI August",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 15, 2025",
+      "title": "Intra-College Programming Championship",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 03, 2025",
+      "title": "Idea Ignite : Software Project Management – Project Contest Apr",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "June 06, 2025",
+      "title": "React JS With Spring Boot – Project Leap May",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 16, 2025",
+      "title": "Deep Dive Into STL And Lambda Tehniques in C",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "September 15, 2025",
+      "title": "Simulathon September",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "July 24, 2025",
+      "title": "Electronics Engineers : Skills and Readiness For Emerging Roles in the Automotive Industry July",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "June 09, 2025",
+      "title": "Evolving Technologies in Contemporary Defence and Aerospace Systems and Holistic insight into Relevant Electronic and Communication Systems Engineerin",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 03, 2025",
+      "title": "Workshop on Embedded IOT for Breakthrough Innovation Mar",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "September 15, 2025",
+      "title": "Simulathon September",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "October 25, 2025",
+      "title": "Animate",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 16, 2025",
+      "title": "Deep Dive Into STL and Lambda Techniques in C",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "September 15, 2025",
+      "title": "Simulathon September",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10 , 2025",
+      "title": "Freshathon",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10 , 2025",
+      "title": "Freshathon",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10 , 2025",
+      "title": "Freshathon",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10 , 2025",
+      "title": "Freshathon",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10 , 2025",
+      "title": "Freshathon",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10 , 2025",
+      "title": "Freshathon",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10 , 2025",
+      "title": "Freshathon",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10 , 2025",
+      "title": "Freshathon",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10 , 2025",
+      "title": "Freshathon",
+      "url": "https://sece.ac.in/events/"
+    },
+    {
+      "date": "May 10 , 2025",
+      "title": "Freshathon",
+      "url": "https://sece.ac.in/events/"
+    }
+  ],
+  "statistics": {
+    "highest_package_lpa": "44",
+    "recruiters_count": "120+",
+    "publications_count": "",
+    "patents_count": ""
+  },
+  "programs": {
+    "vision": "To groom students into globally competent software professionals and meet the ever changing requirements of the industry.",
+    "mission": [
+      "Creating a quality academic environment with relevant IT infrastructure and empowering faculty and students with emerging technologies",
+      "Motivating staff and students to actively involve in lifelong learning and fostering research",
+      "Inculcating leadership and entrepreneurship skills in students",
+      "Generating opportunities for students to evolve as competent software professionals with societal consciousness."
+    ],
+    "peos": [
+      "To prepare graduates for a career in software engineering",
+      "To prepare students for higher studies, research, entrepreneurial and leadership roles by imparting the quality of lifelong learning",
+      "To enable students to apply innovative solutions for real-life problems in computer science domain."
+    ],
+    "pos": [],
+    "psos": []
+  }
+}
